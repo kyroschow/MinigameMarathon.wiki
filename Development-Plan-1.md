@@ -1,0 +1,9 @@
+# Plans for 11/9/2017
+***
+1. For code simplicity, delete `GridViewImageAdapter` and declare an anonymous inner class that extends `BaseAdapter` in `LightsOutGameFragment`. This is because `GridViewImageAdapter` isn't used outside of `LightsOutGameFragment` anyway.
+***
+2. Work on the layout of the math game. Set it up so that the top right is a `Textview` that gets edited when the user interacts with the screen, and the bottom left corner is a `GridView` that displays all the numbers. The right side would be a `ListView` that controls the operators and reset button.
+***
+3. Work on the game mechanics of the math game. Whenever the user interacts with the numbers, the system evaluates the expression created by the player. If it is true, the game is solved. One thing to note is that if the expression cannot be evaluated, a `RunTimeException` will be thrown. So we use a try-catch block to evaluate the expression when possible.
+***
+4. If there's still time, work on `SharedPreferences` that allows the app to store data of each run of the game. This would be in the `EndFragment` class, where all results of the player will be displayed when the game is completed. When the results are displayed, data will be saved into the preferences of the activity. To keep things simple, concatenate all the results and put a certain regrex in between, store them as one string and use `split()` when retrieving data from `SharedPreferences` in the high score screen. Refer to these links for details: [Saving Key-Value Sets](https://developer.android.com/training/data-storage/shared-preferences.html), [SharedPreferences.Editor](SharedPreferences.Editor)
