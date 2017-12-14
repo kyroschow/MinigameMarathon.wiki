@@ -11,3 +11,5 @@
 5. Fix the bug where the grid lines in `MazeView` do not show up for no reason. The reason is probably due to the layout size. Have to check how long the lines were drawn as well as how the layout looks like. Remember to use "Show Layout Bounds" in developer options.
 ***
 6. Change the app icon to something else, and change the green thing to something more appealing. We should also list our github names so that people know who the creators of this app are.
+***
+7. If possible find the minimum amount of steps to complete the maze so that calculating the score would be much more accurate.
