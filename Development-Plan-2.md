@@ -16,4 +16,4 @@
 ***
 8. Finish database integration with the Backendless server.
 ***
-9. Finish ColorGame.
+9. Finish `ColorGame`.
