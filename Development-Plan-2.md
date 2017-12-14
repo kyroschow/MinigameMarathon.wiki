@@ -13,3 +13,7 @@
 6. Change the app icon to something else, and change the green thing to something more appealing. We should also list our github names so that people know who the creators of this app are.
 ***
 7. If possible find the minimum amount of steps to complete the maze so that calculating the score would be much more accurate.
+***
+8. Finish database integration with the Backendless server.
+***
+9. Finish ColorGame.
